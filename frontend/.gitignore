@@ -1,0 +1,14 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+node_modules/
+dist/
+*.local
+.vite/
+
+# TypeScript incremental build artifacts (machine-specific; churn in diffs).
+*.tsbuildinfo
+
+# Playwright
+test-results/
+playwright-report/
+blob-report/
+e2e/.auth/
